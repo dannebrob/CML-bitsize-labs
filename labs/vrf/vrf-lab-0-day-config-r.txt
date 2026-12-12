@@ -1,6 +1,6 @@
 ! replace xxx with correct values
 !
-hostname PExxx
+hostname Rxxx
 !
 no ip domain lookup
 ip domain name lab.local
@@ -20,7 +20,7 @@ ip route vrf MGMT 0.0.0.0 0.0.0.0 10.10.10.1
 enable secret LabEnable123!
 username admin privilege 15 secret LabNetops123!
 !
-crypto key generate rsa modulus 2048
+crypto key generate rsa modulus 3072
 ip ssh version 2
 !
 line con 0
